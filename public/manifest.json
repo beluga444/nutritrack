@@ -1,0 +1,45 @@
+{
+  "name": "NutriTrack — Трекер питания",
+  "short_name": "NutriTrack",
+  "description": "Отслеживайте своё правильное питание каждый день",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#10b981",
+  "categories": ["health", "food", "fitness"],
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Добавить приём пищи",
+      "url": "/?action=add",
+      "description": "Быстрое добавление приёма пищи"
+    },
+    {
+      "name": "Каталог продуктов",
+      "url": "/catalog",
+      "description": "Справочник КБЖУ"
+    }
+  ]
+}
